@@ -1,0 +1,8 @@
+
+{
+  "name": "Elysian Luxe - Modern Women's Fashion",
+  "description": "A high-end, professional women's clothing e-commerce platform featuring an AI Stylist, curated catalogs, and a seamless shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
